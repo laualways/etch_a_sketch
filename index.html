@@ -1,14 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Etch a Sketch</title>
-    <link rel="stylesheet" href="./style.css">
-</head>
-<body>
-    <button id="reset-btn" value="reset">Reset</button>
-    <div id="container"></div>
-    <script src="./script.js"></script>
-</body>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Etch a Sketch</title>
+        <link rel="stylesheet" href="./style.css">
+    </head>
+    <body>
+        <h1>Digital Etch-a-Sketch</h1>
+        <p>An interactive digital canvas built with JavaScript, HTML, and CSS. Choose your grid size and use your mouse to draw.</p>
+        <button id="reset-btn" value="reset">Reset</button>
+
+        <div id="controls">
+            <button id="btn-16">16 x 16</button>
+            <button id="btn-32">32 x 32</button>
+            <button id="btn-64">64 x 64</button>
+        </div>
+
+        <div id="container"></div>
+        <script src="./script.js"></script>
+    </body>
 </html>
